@@ -20,7 +20,9 @@ mongoose.connect(process.env.MONGOOSE_URI)
 
 app.use("/api/todo", todoRouter);
 
-
+app.get("/", (req, res) => {
+    res.send("Backend running on Vercel 🚀");
+});
 
 app.listen(PORT,()=>{
   console.log(`Server is Runing http://localhost:${PORT}`)
